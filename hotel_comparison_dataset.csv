@@ -1,0 +1,51 @@
+Hotel_Name,Brand,City,State,Star_Rating,Property_Type,Rooms,Avg_Price_Per_Night_INR,Monthly_Accommodation,Area,Amenities
+Taj Property 1,Taj,Mumbai,Maharashtra,5-Star,Luxury,250,18000,4200,City Center,WiFi Pool Gym Spa
+Radisson Property 2,Radisson Blu,Delhi,Delhi,5-Star,Business,220,15000,3800,Business District,WiFi Gym Conference
+ITC Property 3,ITC Hotels,Bengaluru,Karnataka,5-Star,Luxury,200,17000,3600,Downtown,Pool Spa Gym
+Oberoi Property 4,Oberoi,Jaipur,Rajasthan,5-Star,Luxury,180,16000,3000,Tourist Hub,Spa Pool Bar
+Marriott Property 5,Marriott,Pune,Maharashtra,4-Star,Business,170,12000,2800,City Center,Gym WiFi Breakfast
+Hyatt Property 6,Hyatt,Chennai,Tamil Nadu,5-Star,Luxury,210,15500,3400,Beachside,Pool Spa Gym
+Lemon Tree Property 7,Lemon Tree,Hyderabad,Telangana,4-Star,Mid-range,150,9000,2600,City Center,WiFi Breakfast
+Lalit Property 8,The Lalit,Kolkata,West Bengal,5-Star,Luxury,230,16500,3200,Downtown,Pool Gym Spa
+Taj Property 9,Taj,Goa,Goa,5-Star,Resort,190,17500,3500,Beachside,Pool Bar Spa
+Radisson Property 10,Radisson Blu,Ahmedabad,Gujarat,4-Star,Business,160,10000,2400,City Center,Gym WiFi
+ITC Property 11,ITC Hotels,Delhi,Delhi,5-Star,Luxury,240,17800,4000,Downtown,Pool Spa Gym
+Oberoi Property 12,Oberoi,Mumbai,Maharashtra,5-Star,Luxury,220,19000,4200,City Center,Pool Spa Bar
+Marriott Property 13,Marriott,Bengaluru,Karnataka,4-Star,Business,180,13000,3000,Business District,Gym Conference WiFi
+Hyatt Property 14,Hyatt,Pune,Maharashtra,4-Star,Business,170,12500,2900,City Center,Gym WiFi
+Lemon Tree Property 15,Lemon Tree,Jaipur,Rajasthan,3-Star,Mid-range,120,7000,2000,Tourist Hub,WiFi Breakfast
+Lalit Property 16,The Lalit,Delhi,Delhi,5-Star,Luxury,230,16800,3400,City Center,Pool Spa Gym
+Taj Property 17,Taj,Chennai,Tamil Nadu,5-Star,Luxury,210,17200,3300,Beachside,Pool Spa Bar
+Radisson Property 18,Radisson Blu,Hyderabad,Telangana,4-Star,Business,175,11500,2700,Downtown,Gym Conference
+ITC Property 19,ITC Hotels,Kolkata,West Bengal,5-Star,Luxury,200,16500,3100,City Center,Pool Spa
+Oberoi Property 20,Oberoi,Goa,Goa,5-Star,Resort,185,18000,3500,Beachside,Pool Spa Bar
+Marriott Property 21,Marriott,Ahmedabad,Gujarat,4-Star,Business,165,10500,2500,City Center,Gym WiFi
+Hyatt Property 22,Hyatt,Bengaluru,Karnataka,5-Star,Luxury,215,16000,3200,Downtown,Pool Spa
+Lemon Tree Property 23,Lemon Tree,Pune,Maharashtra,3-Star,Mid-range,110,6500,1900,City Center,WiFi Breakfast
+Lalit Property 24,The Lalit,Jaipur,Rajasthan,5-Star,Luxury,205,15000,3000,Tourist Hub,Pool Spa
+Taj Property 25,Taj,Delhi,Delhi,5-Star,Luxury,250,18500,4200,Downtown,Pool Spa Gym
+Radisson Property 26,Radisson Blu,Mumbai,Maharashtra,5-Star,Business,220,15800,3600,City Center,Gym Conference
+ITC Property 27,ITC Hotels,Pune,Maharashtra,4-Star,Business,175,12000,2800,City Center,Gym WiFi
+Oberoi Property 28,Oberoi,Bengaluru,Karnataka,5-Star,Luxury,210,17000,3300,Business District,Pool Spa
+Marriott Property 29,Marriott,Chennai,Tamil Nadu,4-Star,Business,165,11800,2600,City Center,Gym WiFi
+Hyatt Property 30,Hyatt,Hyderabad,Telangana,5-Star,Luxury,215,16200,3100,Downtown,Pool Spa
+Lemon Tree Property 31,Lemon Tree,Delhi,Delhi,3-Star,Mid-range,120,7000,2100,City Center,WiFi Breakfast
+Lalit Property 32,The Lalit,Mumbai,Maharashtra,5-Star,Luxury,225,16800,3400,Downtown,Pool Spa Gym
+Taj Property 33,Taj,Goa,Goa,5-Star,Resort,195,18200,3600,Beachside,Pool Spa Bar
+Radisson Property 34,Radisson Blu,Jaipur,Rajasthan,4-Star,Business,160,11000,2400,Tourist Hub,Gym WiFi
+ITC Property 35,ITC Hotels,Ahmedabad,Gujarat,4-Star,Business,170,10800,2500,City Center,Gym WiFi
+Oberoi Property 36,Oberoi,Kolkata,West Bengal,5-Star,Luxury,205,16800,3200,Downtown,Pool Spa
+Marriott Property 37,Marriott,Bengaluru,Karnataka,5-Star,Luxury,220,17500,3400,Business District,Pool Spa Gym
+Hyatt Property 38,Hyatt,Pune,Maharashtra,4-Star,Business,175,12200,2800,City Center,Gym WiFi
+Lemon Tree Property 39,Lemon Tree,Chennai,Tamil Nadu,3-Star,Mid-range,115,6800,2000,City Center,WiFi Breakfast
+Lalit Property 40,The Lalit,Hyderabad,Telangana,5-Star,Luxury,210,16500,3100,Downtown,Pool Spa
+Taj Property 41,Taj,Mumbai,Maharashtra,5-Star,Luxury,250,18800,4200,City Center,Pool Spa Gym
+Radisson Property 42,Radisson Blu,Delhi,Delhi,5-Star,Business,225,16000,3700,Business District,Gym Conference
+ITC Property 43,ITC Hotels,Bengaluru,Karnataka,5-Star,Luxury,210,17200,3300,Downtown,Pool Spa
+Oberoi Property 44,Oberoi,Jaipur,Rajasthan,5-Star,Luxury,190,15800,3000,Tourist Hub,Pool Spa
+Marriott Property 45,Marriott,Pune,Maharashtra,4-Star,Business,175,12000,2800,City Center,Gym WiFi
+Hyatt Property 46,Hyatt,Chennai,Tamil Nadu,5-Star,Luxury,220,16500,3200,Beachside,Pool Spa
+Lemon Tree Property 47,Lemon Tree,Hyderabad,Telangana,3-Star,Mid-range,120,7200,2100,City Center,WiFi Breakfast
+Lalit Property 48,The Lalit,Kolkata,West Bengal,5-Star,Luxury,215,17000,3300,Downtown,Pool Spa
+Taj Property 49,Taj,Goa,Goa,5-Star,Resort,200,18000,3600,Beachside,Pool Spa Bar
+Radisson Property 50,Radisson Blu,Ahmedabad,Gujarat,4-Star,Business,165,11000,2400,City Center,Gym WiFi
